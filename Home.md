@@ -1,1 +1,1 @@
-Welcome to the sql-flow wiki!
+Welcome to the SQLFlow wiki!
