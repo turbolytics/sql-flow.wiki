@@ -72,5 +72,3 @@ Tumbling window that aggregates count of cities.
 ./benchmark/tumbling-window.sh
 ```
 
-
-# Contact Us 
