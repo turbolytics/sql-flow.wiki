@@ -33,35 +33,33 @@ Hardware:
 
 # Scenarios
 
-### Simple Aggregate - Disk / Mem
+## Simple Aggregate - Disk / Mem
 
-Performs a simple aggregate. Output is significantly 
-smaller than input.
+Performs a simple aggregate. Output is significantly smaller than input.
 
 ```
 ./benchmark/simple-agg-disk.sh
 ./benchmark/simple-agg-mem.sh
 ```
 
-### Enriches
+## Enrichment
 
-Performs an enrichment. Output is 1:1 records with input, but
-each output record is enhanced with additional information.
-
-```
-./benchmark/enrichment.sh
-```
-
-### CSV Disk Join
+Performs an enrichment. Output is 1:1 records with input, but each output record is enhanced with additional information.
 
 ```
-./benchmark/csv-disk-join.sh
+./benchmark/enrich.sh
+```
+
+## CSV Disk Join
+
+```
+./benchmark/csv.filesystem.join.yml
 ```
 
 ## CSV Memory Join
 
 ```
-./benchmark/csv-disk-join.sh
+./benchmark/csv.mem.join.yml
 ```
 
 ## In Memory Tumbling Window
