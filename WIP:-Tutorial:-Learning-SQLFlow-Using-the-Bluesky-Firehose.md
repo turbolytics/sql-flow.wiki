@@ -2,4 +2,6 @@
 
 
 
-This post shows how to leverage SQLFlow to process the [Bluesky Firehose](https://docs.bsky.app/docs/advanced-guides/firehose).
+
+
+https://www.linkedin.com/pulse/learning-sqlflow-using-bluesky-firehose-turbolytics-io4je/
