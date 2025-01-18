@@ -2,7 +2,7 @@ Welcome to the SQLFlow wiki!
 
 # Home
 
-SQLFlow is a modern, lightweight stream processor based on DuckDB. We want to enable streaming processing at scale for cheap. The current stream processing tools are built on the JVM. While JVM based tools are proven at scale, they carry a considerable learning curve and are expensive to run. 
+SQLFlow is a modern, lightweight stream processor based on DuckDB. We want to enable stream processing at scale for cheap. The current wave of enterprise stream processing tools are built on the JVM. While JVM based tools are proven at scale, they carry a considerable learning curve and are expensive to run. SQLFlow wants to make it simple, reliable, cost effective and performant to run stream processing at scale. 
 
 
 # FAQ
