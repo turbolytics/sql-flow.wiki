@@ -13,4 +13,4 @@ https://www.linkedin.com/pulse/streaming-iceberg-using-sqlflow-turbolytics-d71pe
 # Custom Stream Processing Logic Using UDFs
 
 
-# Enriching Processing Using buz.dev Cloud Database
+# Stream Enrichment Using buz.dev Cloud Database
