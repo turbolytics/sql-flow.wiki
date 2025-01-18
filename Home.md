@@ -2,5 +2,20 @@ Welcome to the SQLFlow wiki!
 
 # Home
 
+SQLFlow is a modern, lightweight stream processor based on DuckDB. We want to enable streaming processing at scale for cheap. The current stream processing tools are built on the JVM. While JVM based tools are proven at scale, they carry a considerable learning curve and are expensive to run. 
+
 
 # FAQ
+
+**What is SQLFlow?**
+
+SQLFlow is a python-based stream processor. It embeds DuckDB using the python DuckDB library. All stream processing is performed using DuckDB. SQLFlow supports a number of "sources" for ingesting data, and "sinks" for writing data. 
+
+
+**How is SQLFLow different than Flink?**
+
+SQLFlow is based on python. It is deployed as a single process. Horizontal scaling is achieved through the use of Kafka consumer groups. SQLFlow has considerably less features than flink, especially around windowing and aggregations. SQLFlow leverages optimized C library bindings for arrow, duckdb and kafka to achieve high performance processing. Think of SQLFlow is the DuckDB of stream processing. It enables companies to handle stream processing at scale in a lightweight package that is easy to operate, configure and understand, and is cost effective.
+
+**Why would I run SQLFlow?** 
+
+SQLFlow is a good fit if your data throughput < 30k messages per second. It is a good fit for simple stream enrichment, tumbling window aggregations, enhancing streaming data using custom functions (through UDFs). SQLFLow as a great way to create lightweight stream processing for high throughput data streams. 
