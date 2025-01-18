@@ -1,7 +1,0 @@
-[SQLFlow](https://github.com/turbolytics/sql-flow) is a new stream processing engine powered by [DuckDB](https://www.linkedin.com/company/duckdb/). SQLFlow brings [DuckDB](https://www.linkedin.com/company/duckdb/) to streaming data. This means that end-users can run stateful stream processors and configure them using SQL. SQLFlow currently supports #kafka and websockets as datasources. The websocket support makes it trivial to execute SQL against the [Bluesky Social](https://www.linkedin.com/company/bluesky-pbc/) #firehose:
-
-
-
-
-
-https://www.linkedin.com/pulse/learning-sqlflow-using-bluesky-firehose-turbolytics-io4je/
