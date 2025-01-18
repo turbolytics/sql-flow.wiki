@@ -25,7 +25,7 @@ process_virtual_memory_bytes 0.0
 
 **Locally**
 ```
-python3 cmd/sql-flow.py run $(PWD)/dev/config/examples/basic.agg.mem.yml --metrics=prometheus
+python3 cmd/sql-flow.py run $(pwd)/dev/config/examples/basic.agg.mem.yml --metrics=prometheus
 
 2025-01-18 18:41:39,733 [INFO] Starting Prometheus metrics server: http://localhost:8000
 2025-01-18 18:41:40,022 [INFO] consumer loop starting
