@@ -10,6 +10,9 @@ https://www.linkedin.com/pulse/learning-sqlflow-using-bluesky-firehose-turbolyti
 https://www.linkedin.com/pulse/streaming-iceberg-using-sqlflow-turbolytics-d71pe/?trackingId=y5g8yG638vIgRw1LD3LvdA%3D%3D
 
 
+# Join with postgres during stream processing for data enrichment
+
+
 # Custom Stream Processing Logic With UDFs, Using SQLFlow
 
 
