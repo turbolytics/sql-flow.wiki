@@ -1,6 +1,6 @@
 
 
-# Enabling Prometheus Metrics
+# Enable Prometheus Metrics
 
 **Using Docker**
 
