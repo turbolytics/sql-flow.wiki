@@ -7,12 +7,16 @@ https://www.linkedin.com/pulse/learning-sqlflow-using-bluesky-firehose-turbolyti
 
 ## Streaming to Iceberg Using SQLFlow
 
-https://www.linkedin.com/pulse/streaming-iceberg-using-sqlflow-turbolytics-d71pe/?trackingId=y5g8yG638vIgRw1LD3LvdA%3D%3D
+https://www.linkedin.com/pulse/streaming-iceberg-using-sqlflow-turbolytics-d71pe/
 
 
 ## Join Kafka Data With Postgres For Data Enrichment
 
 https://www.linkedin.com/pulse/sqlflow-join-kafka-postgres-enrich-real-time-data-streams-cymue/
+
+## Sink Kafka Data to Postgres Using SQLFlow
+
+https://www.linkedin.com/pulse/using-sqlflow-sink-kafka-data-postgres-turbolytics-ozyje/
 
 
 ## Custom Stream Processing Logic With UDFs, Using SQLFlow
